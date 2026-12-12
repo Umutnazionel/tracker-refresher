@@ -493,3 +493,4 @@
 2026-12-10T08:09:19.373Z: Sayfa yenilendi
 2026-12-11T01:32:20.224Z: Sayfa yenilendi
 2026-12-11T17:05:53.665Z: Sayfa yenilendi
+2026-12-12T08:43:22.234Z: Sayfa yenilendi
